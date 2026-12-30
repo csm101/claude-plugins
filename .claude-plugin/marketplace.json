@@ -1,0 +1,13 @@
+{
+  "name": "mca-software",
+  "description": "Claude Code plugins by MCA Software.",
+  "owner": { "name": "MCA Software s.a.s. di Sirna Carlo & C." },
+  "plugins": [
+    {
+      "name": "delphi-debugger-profiler",
+      "description": "Debugger, profiler and line coverage for Delphi programs on Windows, with the skills to use them.",
+      "homepage": "https://github.com/csm101/delphi-debugger-profiler-for-claude",
+      "source": { "source": "github", "repo": "csm101/delphi-debugger-profiler-for-claude" }
+    }
+  ]
+}
